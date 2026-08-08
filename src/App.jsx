@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { NavLink } from 'react-router-dom';
 
 const navItems = [
   { label: 'Home', href: 'https://simaoromao.com' },
@@ -105,6 +106,7 @@ function App() {
           {navItems.map((item) => (
             <a key={item.label} href={item.href}>{item.label}</a>
           ))}
+          <NavLink to="/second" className="nav-link">Second Page</NavLink>
         </nav>
       </header>
 
